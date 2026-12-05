@@ -1,0 +1,6 @@
+# Нативные сборки Expo и кэши не нужны Vercel (деплоится только apps/web)
+apps/mobile/ios
+apps/mobile/android
+apps/mobile/.expo
+supabase/.temp
+.superpowers

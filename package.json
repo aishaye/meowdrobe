@@ -1,0 +1,20 @@
+{
+  "name": "meowdrobe-monorepo",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "engines": { "node": ">=24.3" },
+  "scripts": {
+    "web:dev": "npm -w apps/web run dev -- --port 3100",
+    "web:test": "npm -w apps/web test",
+    "web:e2e": "npm -w apps/web run test:e2e",
+    "web:build": "npm -w apps/web run build",
+    "mobile:start": "npm -w apps/mobile start",
+    "mobile:test": "npm -w apps/mobile test",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "db:start": "supabase start",
+    "db:reset": "supabase db reset",
+    "db:test": "supabase test db",
+    "db:types": "supabase gen types typescript --local --schema public > packages/db/src/database.types.ts"
+  }
+}

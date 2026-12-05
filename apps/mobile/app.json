@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Meowdrobe",
+    "slug": "vivie-wardrobe",
+    "version": "0.1.0",
+    "scheme": "viviewardrobe",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "club.vivie.wardrobe",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Take photos of your clothes to add them to your wardrobe.",
+        "NSPhotoLibraryUsageDescription": "Choose photos of your clothes to add them to your wardrobe."
+      }
+    },
+    "android": {
+      "package": "club.vivie.wardrobe",
+      "adaptiveIcon": { "foregroundImage": "./assets/icon.png", "backgroundColor": "#FAF9F7" }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      ["expo-splash-screen", { "backgroundColor": "#FAF9F7", "imageWidth": 160 }],
+      "expo-font",
+      "expo-status-bar",
+      "expo-image",
+      ["expo-image-picker", { "cameraPermission": "Take photos of your clothes to add them to your wardrobe.", "photosPermission": "Choose photos of your clothes to add them to your wardrobe.", "microphonePermission": false }]
+    ],
+    "experiments": { "typedRoutes": true },
+    "extra": { "eas": { "projectId": "3dc06cd5-4694-4cb4-8868-22d7b672709f" } },
+    "owner": "aliyawqx"
+  }
+}
